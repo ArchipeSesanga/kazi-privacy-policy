@@ -11,5 +11,3 @@ All links are relative, so it works under `https://<user>.github.io/kazi-privacy
 ## Deploy (GitHub Pages)
 Settings → Pages → Source: **Deploy from a branch** → `main` / `(root)`.
 
-## Before publishing
-Replace `{{STORAGE_REGION}}` in `en/privacy.html` and `fr/privacy.html` with the production Storage bucket region.
